@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440" role="img" aria-labelledby="title desc">
+<title id="title">whoami: Aziz Albatany (AceBreaker / Qiho)</title>
+<desc id="desc">Aziz Albatany, aka AceBreaker or Qiho. Game Programming Student and Informatics student at Universitas Jambi, Minecraft Developer at Lucky Network SEA. Focused on narrative systems and gameplay architecture. Crafts Memory Loop, Programming Pathways, ZT-HAC, KryptoOS. Stack: Unity / C#, Rust, TypeScript, Node.js, Laravel. Band: Crank, post-hardcore and emo revival. Speaks Indonesian and English.</desc>
+<style>
+  text { font-family: 'Courier New', 'DejaVu Sans Mono', monospace; font-size: 14px; fill: #c9c9c9; }
+  .ui { font-size: 12px; fill: #8ee6a8; }
+  .p { fill: #05d9e8; }
+  .cmd { fill: #c9c9c9; }
+  .k { fill: #00ff41; font-weight: 700; }
+  .d { fill: #4f7d5c; }
+  .name { font-size: 21px; font-weight: 700; fill: #00ff41; letter-spacing: 1px; filter: url(#glow); }
+  .alias { fill: #8ee6a8; font-size: 13px; }
+  .l { animation: reveal 24s ease infinite backwards; }
+  .glitch1 { font-size: 21px; font-weight: 700; fill: #ff2079; letter-spacing: 1px; animation: glitch1 6s infinite; }
+  .glitch2 { font-size: 21px; font-weight: 700; fill: #05d9e8; letter-spacing: 1px; animation: glitch2 6s infinite; }
+  .cur { fill: #00ff41; animation: blink 1.1s steps(1) infinite; }
+  .scan { fill: #00ff41; opacity: .03; }
+  @keyframes reveal {
+    0% { opacity: 0; transform: translateY(3px); }
+    3% { opacity: 1; transform: none; }
+    96% { opacity: 1; }
+    100% { opacity: 0; }
+  }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  @keyframes glitch1 {
+    0%, 90%, 100% { transform: translate(0,0); opacity: 0; }
+    90.5% { transform: translate(-3px,-1px); opacity: .85; }
+    91.5% { transform: translate(2px,1px); opacity: .85; }
+    92.5% { transform: translate(0,0); opacity: 0; }
+  }
+  @keyframes glitch2 {
+    0%, 92%, 100% { transform: translate(0,0); opacity: 0; }
+    92.5% { transform: translate(3px,1px); opacity: .85; }
+    93.5% { transform: translate(-2px,-1px); opacity: .85; }
+    94.5% { transform: translate(0,0); opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } .glitch1, .glitch2 { opacity: 0; } }
+</style>
+<defs>
+  <clipPath id="frame"><rect width="820" height="440" rx="12"/></clipPath>
+  <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1b0f24"/><stop offset="1" stop-color="#120819"/>
+  </linearGradient>
+  <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0d0208"/><stop offset="1" stop-color="#0a120d"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="2.2" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<g clip-path="url(#frame)">
+  <rect width="820" height="440" fill="url(#body)"/>
+  <rect width="820" height="32" fill="url(#bar)"/>
+  <line x1="0" y1="32.5" x2="820" y2="32.5" stroke="#1f4a2c"/>
+  <circle cx="22" cy="16" r="5.5" fill="#ff2079"/>
+  <circle cx="40" cy="16" r="5.5" fill="#05d9e8"/>
+  <circle cx="58" cy="16" r="5.5" fill="#00ff41"/>
+  <text class="ui" x="422" y="20" text-anchor="middle">root@qiho-acebreaker:~ — zsh — 80×24</text>
+
+  <g class="scan">
+    <rect y="56" width="820" height="1"/><rect y="80" width="820" height="1"/>
+    <rect y="104" width="820" height="1"/><rect y="128" width="820" height="1"/>
+    <rect y="152" width="820" height="1"/><rect y="176" width="820" height="1"/>
+    <rect y="200" width="820" height="1"/><rect y="224" width="820" height="1"/>
+    <rect y="248" width="820" height="1"/><rect y="272" width="820" height="1"/>
+    <rect y="296" width="820" height="1"/><rect y="320" width="820" height="1"/>
+    <rect y="344" width="820" height="1"/><rect y="368" width="820" height="1"/>
+    <rect y="392" width="820" height="1"/><rect y="416" width="820" height="1"/>
+  </g>
+
+  <text class="l" style="animation-delay:.2s" x="30" y="72"><tspan class="p">root@qiho-acebreaker:~$</tspan><tspan class="cmd"> whoami</tspan></text>
+
+  <g class="l" style="animation-delay:.45s">
+    <text class="glitch1" x="30" y="105">Aziz Albatany</text>
+    <text class="glitch2" x="30" y="105">Aziz Albatany</text>
+    <text class="name" x="30" y="105">Aziz Albatany</text>
+    <text class="alias" x="236" y="104">aka AceBreaker / Qiho</text>
+  </g>
+
+  <text class="l" style="animation-delay:.7s" x="30" y="138"><tspan class="p">root@qiho-acebreaker:~$</tspan><tspan class="cmd"> cat about.txt</tspan></text>
+
+  <text class="l" style="animation-delay:.95s" x="30" y="166"><tspan class="k">role</tspan><tspan x="140">Game Programming Student · Informatics, Universitas Jambi</tspan></text>
+  <text class="l" style="animation-delay:1.1s" x="30" y="191"><tspan class="k">now</tspan><tspan x="140">Minecraft Developer at Lucky Network SEA</tspan></text>
+  <text class="l" style="animation-delay:1.25s" x="30" y="216"><tspan class="k">focus</tspan><tspan x="140">narrative systems &amp; gameplay architecture</tspan></text>
+  <text class="l" style="animation-delay:1.4s" x="30" y="241"><tspan class="k">crafts</tspan><tspan x="140">Memory Loop · Programming Pathways · ZT-HAC · KryptoOS</tspan></text>
+  <text class="l" style="animation-delay:1.55s" x="30" y="266"><tspan class="k">stack</tspan><tspan x="140">Unity / C# · Rust · TypeScript · Node.js · Laravel</tspan></text>
+  <text class="l" style="animation-delay:1.7s" x="30" y="291"><tspan class="k">band</tspan><tspan x="140">Crank — post-hardcore / emo revival</tspan></text>
+  <text class="l" style="animation-delay:1.85s" x="30" y="316"><tspan class="k">locale</tspan><tspan x="140">Indonesian, English</tspan></text>
+  <text class="l" style="animation-delay:2s" x="30" y="341"><tspan class="k">status</tspan><tspan class="d" x="140">probably debugging, or writing riffs</tspan></text>
+
+  <text class="l" style="animation-delay:2.35s" x="30" y="382"><tspan class="p">root@qiho-acebreaker:~$</tspan><tspan class="cmd"> </tspan><tspan class="cur">█</tspan></text>
+</g>
+<rect x="1" y="1" width="818" height="438" rx="11" fill="none" stroke="#00ff41" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>

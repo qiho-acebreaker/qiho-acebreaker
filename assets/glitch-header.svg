@@ -54,14 +54,14 @@
       <rect y="206" width="900" height="1"/>
     </g>
 
-    <text x="46" y="60" class="prompt">root@albatany:~$ whoami</text>
+    <text x="46" y="60" class="prompt">root@qiho-acebreaker:~$ whoami</text>
 
     <text x="46" y="140" class="name-glitch1">AZIZ ALBATANY</text>
     <text x="46" y="140" class="name-glitch2">AZIZ ALBATANY</text>
     <text x="46" y="140" class="name-base">AZIZ ALBATANY</text>
-    <rect class="cursor" x="474" y="98" width="15" height="46"/>
+    <rect class="cursor" x="484" y="98" width="15" height="46"/>
 
-    <text x="48" y="177" class="sub">a.k.a AceBreaker — game dev · musician · pixel artist</text>
+    <text x="48" y="177" class="sub">a.k.a AceBreaker / Qiho — game dev · musician · pixel artist</text>
   </g>
 
   <rect x="1" y="1" width="898" height="218" rx="9" fill="none" stroke="#00ff41" stroke-opacity="0.3" stroke-width="1.5"/>

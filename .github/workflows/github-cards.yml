@@ -1,0 +1,45 @@
+# Redraws the GitHub stats card, the heartbeat "Most Used Languages" card,
+# the CodersRank card and the Last.fm music card with fresh numbers and
+# publishes them to the github-cards branch, which the README reads from
+# (github.svg holds the first two cards side by side).
+
+name: github cards
+
+on:
+  schedule:
+    - cron: "13,43 * * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: github-cards
+  cancel-in-progress: true
+
+jobs:
+  render:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: test the renderers
+        run: python3 -m unittest discover -s scripts
+
+      - name: render stats.svg, langs.svg, github.svg, coderank.svg and music.svg
+        run: python3 scripts/github_cards.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+
+      - name: push the cards to the github-cards branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: github-cards
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
